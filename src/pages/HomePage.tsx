@@ -6,25 +6,28 @@ import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
 import TestimonialPortraitQuote from "@/components/sections/testimonial/TestimonialPortraitQuote";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
 import ModelStage from "@/components/kit/ModelStage";
+import Basketball from "@/components/models/Basketball";
 import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
 
 export default function HomePage() {
   return (
     <>
       <ModelStage
-        shape="ribbon"
+        model={<Basketball />}
         fixed={{
           sm: {
-            y: 0.8,
-            scale: 0.7
+            y: 0.75,
+            scale: 0.75
           },
           scroll: {
-            rotate: 540,
-            tilt: 14,
+            rotate: 720,
+            tilt: 18,
             scale: 0.08,
             x: 0.05
           }
         }}
+        autoRotate={10}
+        pointer={1.5}
         dpr={{
           lg: 1.5,
           sm: 1.25
