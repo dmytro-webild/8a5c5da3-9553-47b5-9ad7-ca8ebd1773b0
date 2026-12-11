@@ -129,12 +129,17 @@ const NavbarMenuPill = ({
                 initial={reduce ? false : { opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: EXPO_OUT, delay: 0.4 }}
-                className="mx-auto mt-auto flex w-[var(--container)] justify-between gap-[1rem] pt-[2rem] font-mono text-[length:var(--text-label)] uppercase"
+                className="mx-auto mt-auto flex w-[var(--container)] flex-col gap-[1rem] pt-[2rem] font-mono text-[length:var(--text-label)] uppercase sm:flex-row sm:items-center sm:justify-between"
               >
                 <a href={contact.href} className="btn-link normal-case">
                   {contact.text}
                 </a>
-                <p className="text-muted-foreground">{brand}</p>
+                <div className="flex flex-wrap items-center gap-[1rem]">
+                  <a href="https://instagram.com/bigcitybuckets" target="_blank" rel="noopener noreferrer" className="btn-link text-accent">Instagram</a>
+                  <a href="https://facebook.com/bigcitybuckets" target="_blank" rel="noopener noreferrer" className="btn-link text-accent">Facebook</a>
+                  <a href="https://tiktok.com/@bigcitybuckets" target="_blank" rel="noopener noreferrer" className="btn-link text-accent">TikTok</a>
+                  <a href="https://x.com/bigcitybuckets" target="_blank" rel="noopener noreferrer" className="btn-link text-accent">X</a>
+                </div>
               </motion.div>
             )}
           </motion.div>

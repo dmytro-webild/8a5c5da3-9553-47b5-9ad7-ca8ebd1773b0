@@ -45,7 +45,7 @@ export default function HomePage() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "EXPLORE LEAGUES",
+            text: "JAN 25 TOURNAMENT",
             href: "#pricing"
           }}
           scrollLabel="SCROLL TO EXPLORE"
@@ -74,8 +74,8 @@ export default function HomePage() {
             },
             {
               title: "CLASH",
-              category: "ONE DAY TOURNAMENTS",
-              description: "High-stakes weekend bracket tournaments where local squads compete for cash prizes and bragging rights.",
+              category: "JAN 25, 2027 TOURNAMENT",
+              description: "Single official tournament on Jan 25, 2027. $300 team ($100/person, 3-4 players). $1,200 1st prize, $700 2nd prize. Refs, jerseys, indoor gym & food included.",
               imageSrc: "https://img.b2bpic.net/free-photo/metal-basketball-hoop_23-2147821018.jpg",
               imageAlt: "Metal basketball hoop"
             },
@@ -92,63 +92,71 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingScopeColumns" data-webild-section-id="PricingScopeColumns-1" data-section="pricing" className="relative z-[45]">
         <PricingScopeColumns
-          tag="Membership Tiers"
-          title="Find your level"
-          description="Pick the schedule and commitment level that matches your game across the GTA."
+          tag="03 / OFFICIAL TOURNAMENT & RATES"
+          title="JANUARY 25, 2027 TOURNAMENT"
+          description="Join the GTA's official 1-day tournament on January 25, 2027. Full-day indoor gym access, certified refs, jerseys, food & drinks, and $1,900 total cash prizes."
           items={[
             {
-              title: "Part-Time",
-              description: "One game per week plus entry into playoff rounds.",
-              price: "$180 CAD",
-              period: "Per player",
+              title: "JAN 25, 2027 TOURNAMENT",
+              description: "Single official tournament. Squad size 3-4 players per team.",
+              price: "$300 CAD",
+              period: "Full Team Entry ($100 per person)",
               specs: [
                 {
-                  label: "Games",
-                  value: "1 game per week"
+                  label: "Tournament Date",
+                  value: "January 25, 2027 (Full Day Access)"
                 },
                 {
-                  label: "Jersey",
-                  value: "Official league jersey"
+                  label: "Team Roster",
+                  value: "3 - 4 People per Team"
                 },
                 {
-                  label: "Playoffs",
-                  value: "Playoff entry included"
+                  label: "1st Place Prize",
+                  value: "$1,200 Cash Prize"
                 },
                 {
-                  label: "Stats",
-                  value: "Per-game stat tracking"
+                  label: "2nd Place Prize",
+                  value: "$700 Cash Prize"
+                },
+                {
+                  label: "Included",
+                  value: "Certified Refs, Game Jerseys, Full-Day Indoor Gym Access"
+                },
+                {
+                  label: "Amenities",
+                  value: "Food, Snacks & Drinks Available On-Site"
                 }
               ],
               button: {
-                text: "Register now",
+                text: "Register Tournament Team",
                 href: "#contact"
               }
             },
             {
-              title: "Full-Time",
-              description: "Multiple weekly games with full league media coverage.",
-              price: "$320 CAD",
-              period: "Per player",
+              title: "WEEKLY RUNS & LEAGUES",
+              description: "Regular seasonal competition and drop-in runs across the GTA.",
+              price: "$180 - $320 CAD",
+              period: "Per Player",
               specs: [
                 {
-                  label: "Games",
-                  value: "Multiple games per week"
+                  label: "Format",
+                  value: "Weekly Open Runs & League Competition"
                 },
                 {
-                  label: "Jersey",
-                  value: "Official league jersey"
+                  label: "Jersey & Refs",
+                  value: "Official League Jersey & Certified Referees"
                 },
                 {
-                  label: "Playoffs",
-                  value: "Guaranteed playoff access"
+                  label: "Playoffs & Stats",
+                  value: "Full Playoff Bracket & Live Online Dashboard"
                 },
                 {
-                  label: "Stats",
-                  value: "Full online dashboard"
+                  label: "Locations",
+                  value: "Toronto, Mississauga, Markham & Brampton"
                 }
               ],
               button: {
-                text: "Register now",
+                text: "Register for League",
                 href: "#contact"
               }
             }
@@ -158,9 +166,9 @@ export default function HomePage() {
 
       <div id="process" data-webild-section="ProcessBentoPanels" data-webild-section-id="ProcessBentoPanels-1" data-section="process" className="relative z-[45]">
         <ProcessBentoPanels
-          tag="03 / OUR CODE"
+          tag="04 / OUR CODE"
           title="Built for true ballers."
-          description="The standards behind every run and tournament across the GTA."
+          description="The standards behind every run, league game, and our January 25 tournament across the GTA."
           items={[
             {
               title: "Earn every bucket",
@@ -184,28 +192,28 @@ export default function HomePage() {
 
       <div id="faq" data-webild-section="FaqHairlineIndex" data-webild-section-id="FaqHairlineIndex-1" data-section="faq" className="relative z-[45]">
         <FaqHairlineIndex
-          tag="05 / GAME FAQ"
+          tag="05 / TOURNAMENT & GAME FAQ"
           title="Got Questions?"
           items={[
             {
-              title: "Where are games played?",
-              description: "Games and weekly runs are held at premier facilities across the GTA, including our primary hub at 75 Carl Hall Rd in Toronto."
+              title: "When is the upcoming tournament and what are the fees?",
+              description: "Our single official tournament takes place on January 25, 2027. Entry fee is $100 per person, or $300 per full team (3-4 people per team)."
             },
             {
-              title: "How do I register as a free agent?",
-              description: "Submit a player registration preview form on our contact section. Select your experience level and preferred GTA location to get placed."
+              title: "What are the cash prizes for the January 25 tournament?",
+              description: "1st place wins a $1,200 cash prize, and 2nd place wins a $700 cash prize."
             },
             {
-              title: "What is included in league fees?",
-              description: "League packages start from $180 CAD for part-time tiers and $320 CAD for full-time competition, covering certified refs and court time."
+              title: "What is included with our tournament entry?",
+              description: "Your registration includes certified referees, custom game jerseys, and full-day indoor gym access. Food, snacks, and drinks are available on site."
             },
             {
-              title: "Can I bring my own team?",
-              description: "Yes. You can register a full team preview roster. Full-time divisions include ref fees, stat tracking, awards, and playoff eligibility."
+              title: "Are there any other tournament dates?",
+              description: "No, January 25, 2027 is our single official tournament listing."
             },
             {
-              title: "Are drop-in weekly runs available?",
-              description: "Weekly runs operate on a scheduled basis throughout Toronto, Mississauga, Markham, Brampton, and Vaughan for hoopers of all levels."
+              title: "Where are games and weekly runs held?",
+              description: "Games, tournament play, and weekly runs are held at premier indoor facilities across the GTA, including our primary hub at 75 Carl Hall Rd in Toronto."
             }
           ]}
         />
@@ -260,22 +268,22 @@ export default function HomePage() {
             },
             {
               name: "experience",
-              label: "Playing experience",
-              placeholder: "College, High School, Rec League"
+              label: "Playing experience / Squad roster",
+              placeholder: "3-4 player names, experience level"
             },
             {
               name: "details",
               label: "Team notes",
               type: "textarea",
-              placeholder: "Preview registration details or questions"
+              placeholder: "Preview registration details or questions for Jan 25 tournament / leagues"
             }
           ]}
           servicesLabel="Registration type"
           services={[
-            "Full Team",
-            "Free Agent",
+            "Jan 25 Tournament Squad",
+            "Jan 25 Free Agent",
             "Weekly Runs",
-            "Tournament"
+            "League Registration"
           ]}
           button={{
             text: "Submit Preview"

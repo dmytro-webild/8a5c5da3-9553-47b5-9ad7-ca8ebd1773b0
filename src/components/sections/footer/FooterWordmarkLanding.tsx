@@ -5,11 +5,13 @@ import { twMerge } from "tailwind-merge";
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type Link = { text: string; href: string };
+type SocialLink = { name: string; href: string };
 
 type FooterWordmarkLandingProps = {
   brand?: string;
   mark?: string;
   links?: Link[];
+  socials?: SocialLink[];
   tagline?: string;
   copyright?: string;
   ariaLabel?: string;
@@ -22,6 +24,12 @@ export default function FooterWordmarkLanding({
   links = [
     { text: "Privacy policy", href: "#" },
     { text: "Terms of use", href: "#" },
+  ],
+  socials = [
+    { name: "Instagram", href: "https://instagram.com/bigcitybuckets" },
+    { name: "Facebook", href: "https://facebook.com/bigcitybuckets" },
+    { name: "TikTok", href: "https://tiktok.com/@bigcitybuckets" },
+    { name: "X", href: "https://x.com/bigcitybuckets" },
   ],
   tagline = "Independent minds. Shared ambition.",
   copyright = "© Ostra Studio 2026",
@@ -82,6 +90,23 @@ export default function FooterWordmarkLanding({
               </li>
             ))}
           </ul>
+        )}
+
+        {socials && socials.length > 0 && (
+          <div className="mt-[clamp(1.5rem,1.2rem+1vw,2rem)] flex flex-wrap items-center gap-x-[1.25rem] gap-y-[0.75rem] border-t border-border/60 pt-[1.25rem]">
+            <p className="font-mono text-[length:var(--text-label)] uppercase tracking-wider text-muted-foreground">CONNECT:</p>
+            {socials.map((social, index) => (
+              <a
+                key={index}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-link text-accent hover:text-foreground"
+              >
+                {social.name}
+              </a>
+            ))}
+          </div>
         )}
 
         <div className="mt-[clamp(1.5rem,1.2rem+1.2vw,2.25rem)] grid grid-cols-1 gap-[8px] border-t border-border py-[28px] font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground lg:grid-cols-3 lg:items-center">
