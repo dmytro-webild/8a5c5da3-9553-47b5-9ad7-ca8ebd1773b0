@@ -92,12 +92,7 @@ const ProcessBentoPanels = ({
               whileInView={{ clipPath: "inset(0% 0% 0% 0%)" }}
               viewport={{ once: true, margin: "0px 0px -8% 0px" }}
               transition={{ duration: kit.slow, ease: kit.ease, delay: i * 0.08 }}
-              className={cn(
-                "flex min-h-[15rem] flex-col justify-between gap-[2rem] p-[1.75rem] transition-all duration-300 lg:min-h-[19rem]",
-                i === 0
-                  ? "bg-accent text-accent-foreground font-semibold shadow-[0_0_24px_rgba(255,102,0,0.3)]"
-                  : "kit-card border border-border/80 hover:border-primary/50 hover:shadow-[0_0_20px_rgba(255,85,0,0.12)]"
-              )}
+              className={cn("flex min-h-[15rem] flex-col justify-between gap-[2rem] p-[1.75rem] lg:min-h-[19rem]", i === 0 ? "bg-accent text-accent-foreground" : "kit-card")}
             >
               <p className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5]">{`${String(i + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}`}</p>
               <div className="flex flex-col gap-[0.75rem]">

@@ -119,16 +119,8 @@ const PricingScopeColumns = ({
                   hide: { clipPath: "inset(100% 0% 0% 0%)" },
                   show: { clipPath: "inset(0% 0% 0% 0%)", transition: { duration: kit.slow, ease: kit.ease, delay: index * 0.08 } },
                 }}
-                className={cn(
-                  "kit-card relative flex h-full flex-col p-[clamp(1.25rem,1.8vw,1.5rem)] [container-type:inline-size]",
-                  index === 1 && "border border-primary/50 shadow-[0_0_30px_rgba(255,85,0,0.16)]"
-                )}
+                className="kit-card flex h-full flex-col p-[clamp(1.25rem,1.8vw,1.5rem)] [container-type:inline-size]"
               >
-                {index === 1 && (
-                  <div className="mb-3 inline-self-start self-start rounded-full bg-primary px-3 py-0.5 font-mono text-[0.65rem] font-semibold uppercase tracking-wider text-primary-foreground">
-                    FULL SEASON / MOST POPULAR
-                  </div>
-                )}
                 <h3 className="text-balance text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{item.title}</h3>
                 {item.description && <p className="mt-[1rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">{item.description}</p>}
                 <p className="mt-[clamp(2rem,3vw,3rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>
