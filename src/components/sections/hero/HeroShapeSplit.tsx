@@ -90,6 +90,16 @@ const HeroShapeSplit = ({
       <div className="relative min-h-svh overflow-hidden">
         <div className="relative mx-auto flex min-h-svh w-[var(--container)] flex-col pb-[clamp(4rem,12svh,7rem)] pt-[clamp(6.5rem,15svh,10rem)] lg:pt-[clamp(7rem,17svh,10rem)]">
           <div className="relative z-10 flex flex-col items-start lg:w-1/2 lg:pr-[var(--gap)]">
+            <motion.div
+              initial={reduce ? false : { opacity: 0, scale: 0.95 }}
+              animate={go ? { opacity: 1, scale: 1 } : undefined}
+              transition={{ duration: 0.4, delay: 0.1 }}
+              className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-primary/40 bg-primary/10 px-3.5 py-1 font-mono text-[0.7rem] uppercase tracking-widest text-primary backdrop-blur-md"
+            >
+              <span className="size-2 rounded-full bg-primary animate-pulse" />
+              <span>TORONTO / GTA STREETBALL DIVISION</span>
+            </motion.div>
+
             <div className="flex items-center gap-[0.875rem] font-mono text-[length:var(--text-label)] uppercase leading-[1.5]">
               <p className="sr-only">{tag}</p>
               <div aria-hidden="true" className="flex whitespace-nowrap">
